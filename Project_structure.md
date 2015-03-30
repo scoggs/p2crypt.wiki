@@ -2,6 +2,9 @@
 
 This document gives an overview for adding projects.
 
+When adding a new feature, please create a new branch (create a new one).
+Once done, create a pull request to have it merged into master, please note that unit testing is mandatory for new features. **TODO: coverage requirements?**
+
 ## Sourcecode
 
 All source code is to reside in the "src" folder. All solution files will also be placed directly into "src".
