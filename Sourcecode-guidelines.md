@@ -2,6 +2,9 @@
 
 Please take a look at the [.Net Framework Guidelines](https://msdn.microsoft.com/en-us/library/ms229042(v=vs.110).aspx).
 
+One exception is we prefix private member variables with _ ("underscore").
+E.g. "private int _foo;"
+
 We also use NArrange to format the sourcecode.
 
 Currently you have to manually execute NArrange to organize the code (but it will be added as some sort of pre-commit hook/pre-build hook soon).
